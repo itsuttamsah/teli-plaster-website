@@ -1,0 +1,10 @@
+{
+  "name": "teli-plaster-website",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "dev:pages": "npx wrangler pages dev public",
+    "check": "node scripts/check-site.js",
+    "generate:art": "python scripts/generate-original-art.py"
+  }
+}
