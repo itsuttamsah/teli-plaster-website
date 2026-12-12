@@ -35,7 +35,7 @@ The Cloudflare email endpoint is simulated with a configuration error locally; u
 ## Before deploying
 1. Confirm `https://teliplaster.com` is the final public domain in HTML metadata, `sitemap.xml` and `robots.txt`.
 2. Add photos using the filenames in `public/assets/images/README.txt`. Until a file exists, the site shows a neutral "Photo coming soon" fallback.
-3. Add real Facebook/Instagram URLs in `config.js` (`social`) to show their icons.
+3. The Facebook link is configured in `config.js` (`social`); add an Instagram URL there to show its icon too.
 4. Full-size source images kept in `public/assets/images/New folder/` are excluded from Git; the optimized WebP copies in the named image folders are the files used by the website.
 
 ## Gmail enquiry setup

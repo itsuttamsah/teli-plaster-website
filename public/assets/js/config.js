@@ -11,7 +11,7 @@ window.SITE={
  "map": "https://maps.app.goo.gl/88HGKKzUktUWGHqS8",
  "waLink": "https://wa.me/9779804150542?text=Hello%20Teli%20Plaster%20Cornice%20Service%2C%20I%20would%20like%20to%20enquire%20about%20your%20plaster%20cornice%20services.%20Please%20share%20more%20information.",
  "social": {
-  "facebook": "",
+  "facebook": "https://www.facebook.com/teliplaster/",
   "instagram": ""
  },
  "services": [
